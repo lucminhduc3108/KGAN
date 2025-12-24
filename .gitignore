@@ -1,0 +1,64 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+*.pyc
+*.pyo
+*.pyd
+
+# Model files (too large for GitHub)
+# Ignore entire model directories
+bert-base-uncased/
+roberta-base/
+*.bin
+*.safetensors
+*.h5
+*.pb
+
+# Embeddings (large files)
+embeddings/
+*.pkl
+*.pkl.gz
+*.txt
+!requirements.txt
+!readme.md
+!*.md
+
+# Model weights
+model_weight/
+*.pth
+*.pt
+*.ckpt
+*.hdf5
+*.weights
+
+# Preprocessed datasets
+dataset_npy/
+*.npz
+*.npy
+*.hdf5
+*.h5
+
+# Raw datasets (if large)
+# Uncomment if dataset folder is too large:
+# dataset/
+
+# Experiment results
+experiment_results/
+results/
+outputs/
+checkpoints/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.class

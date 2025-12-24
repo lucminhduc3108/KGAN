@@ -1,0 +1,40 @@
+# Core dependencies for KGAN project
+# Python 3.7 required
+
+# Build tools (install first to avoid build errors)
+cython<3.0  # Python 3.7 compatible version
+setuptools<60.0  # Older setuptools for Python 3.7 compatibility
+
+# Deep Learning Framework
+torch>=1.7.0,<1.8.0  # PyTorch GPU version 1.7
+torchvision>=0.8.0,<0.9.0
+
+# Scientific Computing
+numpy==1.19.4
+pandas>=1.0.0,<1.3.0  # Python 3.7 compatible
+
+# Machine Learning
+scikit-learn>=0.23.0,<0.24.0  # Python 3.7 compatible
+
+# NLP Libraries
+nltk==3.3
+# Note: spacy and its dependencies should be installed via conda or with pre-built wheels
+# See SETUP.md for installation instructions
+# spacy==2.2.0  # Install separately to avoid build issues
+# Note: en_core_web_lg (large model) is required for RGAT model
+# Install via: python -m spacy download en_core_web_lg
+# The README mentions en_core_web_sm, but the code actually uses en_core_web_lg
+
+# BERT and Transformers
+pytorch-pretrained-bert==0.6.2
+transformers>=4.0.0,<4.21.0  # For RobertaModel support, older version for Python 3.7
+# Note: safetensors may need to be installed separately with compatible version
+
+# Model Analysis Tools
+torchstat>=0.0.7
+thop>=0.0.31
+
+# Utilities
+tqdm>=4.50.0
+urllib3<2.0  # Python 3.7 compatibility (OpenSSL 1.1.0)
+
